@@ -1,6 +1,6 @@
 import { Application, Assets, Graphics, Container, Text } from "pixi.js";
 import manifest from "./manifest.json";
-import { Ball, BallConfig, Hitbox } from "../scripts/index";
+import { Ball, BallConfig, Hitbox, displayObj} from "../scripts/index";
 import { hitboxthatdoesnothing } from "../scripts/hitboxthatdoesnothing";
 
 const BORDER_PADDING = 40;
@@ -22,6 +22,7 @@ export interface appBounds {
 }
 
 let id = 0;
+let textHeight = 0;
 const app = new Application();
 const displays = new Container();
 const gameContainer = new Container();
@@ -29,7 +30,7 @@ export let ballsconfig: Record<string, BallConfig>;
 export let gameBounds: appBounds;
 export const debugGfx = new Graphics();
 export const balls: Record<number, Ball> = {};
-export const ballDisplays: Record<number, Text> = {};
+export const ballDisplays: Record<number, displayObj> = {};
 
 export function setTimeflow(b: boolean) {
   timeFlow = b;
@@ -44,23 +45,25 @@ export function randInt(min: number, max: number): number {
 }
 
 export function removeBall(id: number) {
-  ballDisplays[id].removeFromParent();
+  ballDisplays[id].textObj.removeFromParent();
   delete ballDisplays[id];
   delete balls[id];
 }
 
 export async function addBall(name: string, team?: number, health?: number) {
   const b = new Ball(name, id, team, health);
-  const t = new Text({ text: b.title });
   //await Assets.loadBundle(name);
 
-  ballDisplays[id] = t;
+  ballDisplays[id] = b.getDisplay();
   balls[id] = b;
 
   gameContainer.addChild(b);
-  displays.addChild(t);
+  displays.addChild(ballDisplays[id].textObj);
 
-  t.y += 24 * (id + 1);
+  ///y needs to be changed
+  ballDisplays[id].textObj.y += 30 * (textHeight + 1);
+
+  textHeight += ballDisplays[id].lines.length + 2;
 
   id++;
 }

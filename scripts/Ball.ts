@@ -12,6 +12,17 @@ export interface Velocity {
   y: number;
 }
 
+export interface displayLabel{
+  id: string,
+  label : string,
+  value : any
+}
+
+export interface displayObj{
+  lines : displayLabel[],
+  textObj: Text,
+}
+
 export interface BallConfig {
   title: string;
   file: string;
@@ -36,7 +47,11 @@ export interface BallConfig {
     anchor_x: number,
     anchor_y?: number
   }];
-  displayedStats: {};
+  displayedStats: [{
+    id : string,
+    label : string,
+    value : any
+  }];
   hideHealth: boolean;
   tint: ColorSource
 }
@@ -164,6 +179,7 @@ class scaleComponent implements BComponent {
     switch (this.parent.name) {
       case "unarmed": {
         this.parent.speedCap += 0.3;
+        this.parent.updateDisplay("speedCapDisplay", Math.round(this.parent.speedCap * 10)/10)
         break;
       }
       case "sword": {
@@ -225,6 +241,7 @@ export class Ball extends Container {
   public cellArr: Ball[] | null = null;
   public velocity: Velocity;
   private components: BComponent[];
+  private displays: displayObj;
 
   constructor(
     ballType: string,
@@ -331,6 +348,32 @@ export class Ball extends Container {
       }
     }
 
+    if(displayedStats){
+      const t = new Text({text : this.title + "\n"});
+      const l : displayLabel[] = [];
+      for(const key of displayedStats){
+
+        const display : displayLabel = {
+          id : key.id,
+          label : key.label,
+          value : key.value
+        }
+
+        if(display.id === "hpDisplay"){
+          display.value = this.health;
+        }
+
+        l.push(display);
+
+        t.text += display.label + display.value + "\n";
+      }
+
+      this.displays = {
+        lines : l,
+        textObj : t
+      }
+    }
+
     // Assets.addBundle(this.name, 
     //   bundle.map(path => ({
     //   alias: path.split('/').pop()?.split('.')[0] || path,
@@ -349,7 +392,10 @@ export class Ball extends Container {
     }
 
     this.move(delta);
-    this.updateDisplay();
+    if(this.name === "unarmed"){
+      this.updateDisplay("speedDisplay", Math.round(Math.hypot(this.velocity.x, this.velocity.y) * 10)/10);
+    }
+    //this.updateDisplay("hpDisplay", Math.round(this.health));
 
     for (const key of this.hitboxes) {
       key.update(deltams);
@@ -419,6 +465,7 @@ export class Ball extends Container {
     this.health -= damageTaken;
     this.healthLabel.text = Math.round(this.health);
     this.colorMatrix.brightness(1.2, false);
+    this.updateDisplay("hpDisplay", Math.round(this.health));
     
     if (this.health > 0) {
       setTimeflow(false);
@@ -620,10 +667,22 @@ export class Ball extends Container {
   heal(n : number){
     this.health += n;
     this.healthLabel.text = Math.round(this.health);
+    this.updateDisplay("hpDisplay", Math.round(this.health));
   }
 
-  updateDisplay(){
-    ballDisplays[this.id].text = this.title + ": " + Math.round(this.health);
+  updateDisplay(id : string, value : any){
+    for (const key of this.displays.lines) {
+      const temp = key.label + key.value;
+      if(key.id === id){
+        key.value = value
+        this.displays.textObj.text = this.displays.textObj.text.replace(temp, key.label + key.value);
+      }
+    }
+    //ballDisplays[this.id].text = this.title + ": " + Math.round(this.health);
+  }
+
+  getDisplay(){
+    return this.displays;
   }
 
   // hasComponent(s : string) : boolean{

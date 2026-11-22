@@ -42,11 +42,13 @@
             "anchor_x" : 0,
             "anchor_y" : 0
         }],
-        "displayedStats" : {
-            "Health" : 100,
-            "Current Speed" : 0,
-            "Max Speed" : 0
-        },
+        "displayedStats" : [
+            {
+                "id" : "hpDisplay",
+                "label" : "Health: ",
+                "value" : 100
+            }
+        ],
         "hideHealth" : true
     },
     "unarmed" : {
@@ -55,7 +57,8 @@
         "atk" : 1,
         "scl" : 1,
         "speedCap" : 8,
-        "components": [{
+        "components": [
+        {
             "name" : "collisionDmgComponent",
             "tags" : ["onCollide"]
         },
@@ -74,7 +77,8 @@
         
         }
         ],
-        "hitboxes" : [{
+        "hitboxes" : [
+        {
             "type" : "hitbox",
             "file" : "empty.png",
             "dmg" : 1 ,
@@ -85,11 +89,22 @@
             "anchor_x" : 0,
             "anchor_y" : 0
         }],
-        "displayedStats" : {
-            "Health" : 100,
-            "Current Speed" : 0,
-            "Max Speed" : 0
-        },
+        "displayedStats" : [
+            {   
+                "id" : "hpDisplay",
+                "label" : "Health: ",
+                "value" : 100
+            },
+            {   "id" : "speedDisplay",
+                "label" : "Current Speed: ",
+                "value" : 1
+            },
+            {
+                "id" : "speedCapDisplay",
+                "label" : "Max Speed: ",
+                "value" : 1
+            }
+        ],
         "tint" : "#808080"
     },
     "sword" : {
@@ -121,11 +136,13 @@
             "anchor_y" : 0.5
 
         }],
-        "displayedStats" : {
-            "Health" : 100,
-            "Current Speed" : 0,
-            "Max Speed" : 0
-        },
+        "displayedStats" : [
+            {
+                "id" : "hpDisplay",
+                "label" : "Health: ",
+                "value" : 100
+            }
+        ],
         "tint" : "#FF7F7F"
     }
 }
