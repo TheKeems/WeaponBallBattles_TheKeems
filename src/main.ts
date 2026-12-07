@@ -150,7 +150,7 @@ async function init() {
   app.ticker.add((ticker) => {
     if (timeFlow) {
       debugGfx.clear();
-      //drawHitboxDebug(testbox);
+      //drawHitboxDebug(balls[0].hitboxes[0]);
       for (const [key, ball] of Object.entries(balls)) {
         ball.update(ticker.deltaTime, ticker.deltaMS);
       }

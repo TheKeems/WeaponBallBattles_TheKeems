@@ -6,7 +6,7 @@ import { Ball } from "./Ball";
 export interface iFrame {
     origin: Ball;
     duration: number;
-    touch : boolean
+    touch: boolean
 }
 
 interface HComponent {
@@ -23,7 +23,8 @@ export class Hitbox extends Sprite {
     //LIKELY NOT NEEDED
     public par: Ball;
     public iFrames: iFrame[] = [];
-    public active : boolean;
+    public active: boolean;
+    private hitFriendly: boolean;
     private shape: hitboxShape;
     public hitbox_width;
     public hitbox_height;
@@ -35,9 +36,10 @@ export class Hitbox extends Sprite {
         width: number,
         height: number,
         shape: hitboxShape,
-        active : boolean,
+        active: boolean,
         anchor: number,
-        anchor_y ?: number
+        anchor_y?: number,
+        hitFriendly: boolean = false
     ) {
         super({
             texture: Assets.get(file),
@@ -56,6 +58,7 @@ export class Hitbox extends Sprite {
         this.dmg = dmg;
         this.shape = shape;
         this.active = active;
+        this.hitFriendly = hitFriendly;
     }
 
     update(deltams: number) {
@@ -65,32 +68,24 @@ export class Hitbox extends Sprite {
                 removeFromArr(this.iFrames, i);
             }
         }
-        
+
         //const cell = collisionMatrix[Math.floor(this.x/gameBounds.cell_size)][Math.floor(this.y/gameBounds.cell_size)];
-        if(this.active){
+        if (this.active) {
             const boundBox = this.getBoundBox(this.getCorners(this));
 
             //yeah forgot about hitboxes crossing cells
 
-            const r_int = Math.floor((boundBox[2].x - boundBox[0].x)/gameBounds.cell_size) + 1;
-            const h_int = Math.floor((boundBox[2].y - boundBox[0].y)/gameBounds.cell_size) + 1;
-           
-            for (let i = -r_int; i <= r_int; i++) {
-                for (let j = -h_int; j <= h_int; j++) {
-                    const r = Math.floor(boundBox[0].x / gameBounds.cell_size) + i;
-                    const c = Math.floor(boundBox[0].y / gameBounds.cell_size) + j;
-                    if (r >= 0 && c >= 0 && r < collisionMatrix.length && c < collisionMatrix[r].length) {
-                        for (const key of collisionMatrix[r][c]) {
-                            if (key.team != this.par.team && this.checkHit(key)) {
-                                let iframe = false;
-                                for (const i of this.iFrames) {
-                                    if (i.origin === key) {
-                                        iframe = true;
-                                    }
-                                }
-                                if (!iframe) {
-                                    this.dealDamage(key);
-                                }
+            const r_start = Math.floor(boundBox[0].x / gameBounds.cell_size);
+            const c_start = Math.floor(boundBox[0].y / gameBounds.cell_size);
+            const r_end = Math.floor((boundBox[2].x - 0.0000001) / gameBounds.cell_size);
+            const c_end = Math.floor((boundBox[2].y - 0.0000001) / gameBounds.cell_size);
+
+            for (let i = r_start; i <= r_end; i++) {
+                for (let j = c_start; j <= c_end; j++) {
+                    if (i >= 0 && j >= 0 && i < collisionMatrix.length && j < collisionMatrix[i].length) {
+                        for (const key of collisionMatrix[i][j]) {
+                            if (this.checkHit(key)) {
+                                this.onHit(key);
                             }
                         }
                     }
@@ -116,13 +111,13 @@ export class Hitbox extends Sprite {
         ];
 
         const space = this.par.parent;
-        if(!space){
+        if (!space) {
             return local.map(p => obj.toGlobal(p));
         }
         return local.map(p => space.toLocal(obj.toGlobal(p)));
     };
 
-    getBoundBox(corners : Point[]) : Point[]{
+    getBoundBox(corners: Point[]): Point[] {
         const boundBox = [new Point(999999, 999999), new Point(999999, -1), new Point(-1, -1), new Point(-1, 999999)];
         for (const key of corners) {
 
@@ -144,6 +139,10 @@ export class Hitbox extends Sprite {
     }
 
     checkHit(other: Ball): boolean {
+        if (other.team == this.par.team && !this.hitFriendly) {
+            return false
+        }
+
         if (this.shape === hitboxShape.CIRCLE) {
             const dx = other.x - this.x;
             const dy = other.y - this.y;
@@ -192,6 +191,18 @@ export class Hitbox extends Sprite {
         return false;
     }
 
+    onHit(other: Ball) {
+        let iframe = false;
+        for (const i of this.iFrames) {
+            if (i.origin === other) {
+                iframe = true;
+            }
+        }
+        if (!iframe) {
+            this.dealDamage(other);
+        }
+    }
+
     dealDamage(other: Ball) {
         let iframe = false;
         for (const i of this.iFrames) {
@@ -200,11 +211,11 @@ export class Hitbox extends Sprite {
             }
         }
         if (!iframe) {
-            
+
             //other.takeDamage(this.par.getAtk());
             this.par.preDamage(other);
             other.takeDamage(this.dmg * (this.par.getatkMod() >= 0 ? (1 + this.par.getatkMod()) : (1 / (1 - this.par.getatkMod()))));
-            this.iFrames.push({ origin: other, duration: 50, touch : true });
+            this.iFrames.push({ origin: other, duration: 50, touch: true });
             this.par.dealDamage(other);
         }
     }

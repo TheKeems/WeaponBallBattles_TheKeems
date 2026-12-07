@@ -579,14 +579,17 @@ export class Ball extends Container {
 
   addAtk(i: number) {
     this.atk += i;
+    this.updateDisplay("atkDisplay", this.atk);
   }
 
   setAtk(i: number) {
     this.atk = i;
+    this.updateDisplay("atkDisplay", this.atk);
   }
 
   incrAtk(i: number) {
     this.atk += i;
+    this.updateDisplay("atkDisplay", this.atk);
   }
 
   getAtk(): number {

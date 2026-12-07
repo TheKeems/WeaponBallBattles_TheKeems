@@ -47,7 +47,13 @@
                 "id" : "hpDisplay",
                 "label" : "Health: ",
                 "value" : 100
+            },
+            {   
+                "id" : "atkDisplay",
+                "label" : "Attack: ",
+                "value" : 1
             }
+            
         ],
         "hideHealth" : true
     },
@@ -116,8 +122,8 @@
         "components": [{
             "name" : "scaleComponent",
             "tags" : ["onDamage"]
-        
-        },{
+        },
+        {
             "name" : "soundComponent",
             "tags" : ["onDamage"],
             "args" : ["main/sword/swordHit.mp3"]
@@ -141,6 +147,11 @@
                 "id" : "hpDisplay",
                 "label" : "Health: ",
                 "value" : 100
+            },
+                        {   
+                "id" : "atkDisplay",
+                "label" : "Attack: ",
+                "value" : 1
             }
         ],
         "tint" : "#FF7F7F"
