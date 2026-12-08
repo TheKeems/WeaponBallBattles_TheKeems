@@ -107,7 +107,7 @@
             },
             {
                 "id" : "speedCapDisplay",
-                "label" : "Max Speed: ",
+                "label" : "Scaling Cap: ",
                 "value" : 1
             }
         ],

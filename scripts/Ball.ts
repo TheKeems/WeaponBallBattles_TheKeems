@@ -359,8 +359,23 @@ export class Ball extends Container {
           value : key.value
         }
 
-        if(display.id === "hpDisplay"){
-          display.value = this.health;
+        switch(display.id){
+          case "hpDisplay":{
+            display.value = this.health;
+            break;
+          }
+          case "speedDisplay":{
+            display.value = Math.hypot(this.velocity.x, this.velocity.y);
+            break;
+          }
+          case "speedCapDisplay":{
+            display.value = this.speedCap;
+            break;
+          }
+          case "atkDisplay":{
+            display.value = this.atk;
+            break;
+          }
         }
 
         l.push(display);
@@ -434,7 +449,9 @@ export class Ball extends Container {
 
     this.collideWithBorder(delta);
 
-    this.velocity.y += 0.2 * delta;
+    if(this.name === "unarmed" && Math.hypot(this.velocity.x, this.velocity.y) < this.speedCap){
+      this.velocity.y += 0.2 * delta;
+    }
 
   }
 
@@ -507,11 +524,12 @@ export class Ball extends Container {
       this.y = gameBounds.bottom - hh;
 
       this.velocity.y = -Math.abs(this.velocity.y);
+
       if (this.velocity.y > -10) {
         this.velocity.y -= this.speedCap / 2;
       }
       if (Math.abs(this.velocity.x) <= this.speedCap / 2) {
-        this.velocity.x += randInt(-1, 1) * this.speedCap;
+        this.velocity.x += randInt(-1, 1) * this.speedCap / 2;  
       }
     }
   }
