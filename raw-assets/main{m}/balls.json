@@ -8,7 +8,7 @@
     },
     "verity" : {
         "title" : "Verity",
-        "file" : "verity.png",
+        "file" : "main/verity/images/verity.png",
         "atk" : 1,
         "scl" : 1,
         "speedCap" : 8,
@@ -23,12 +23,12 @@
         {
             "name" : "shapeshiftComponent",
             "tags" : ["onCollide"],
-            "args" : ["main/verity/verity.png", "main/verity/falsity.png", "main/verity/cruelty.png", "main/verity/lovity.png"]
+            "args" : ["main/verity/images/verity.png", "main/verity/images/falsity.png", "main/verity/images/cruelty.png", "main/verity/images/lovity.png"]
         },
         {
             "name" : "soundComponent",
             "tags" : ["onCollide"],
-            "args" : ["main/verity/hey.mp3", "main/verity/its me.mp3", "main/verity/its verity.mp3", "main/verity/ask me anything.mp3","main/verity/i know about a million things.mp3"]
+            "args" : ["main/verity/sfx/hey.mp3", "main/verity/sfx/its me.mp3", "main/verity/sfx/its verity.mp3", "main/verity/sfx/ask me anything.mp3","main/verity/sfx/i know about a million things.mp3"]
         }
         ],
         "hitboxes" : [{
@@ -79,7 +79,7 @@
         {
             "name" : "soundComponent",
             "tags" : ["onDamage"],
-            "args" : ["main/unarmed/unarmedHit.mp3"]
+            "args" : ["main/unarmed/sfx/unarmedHit.mp3"]
         
         }
         ],
@@ -126,12 +126,12 @@
         {
             "name" : "soundComponent",
             "tags" : ["onDamage"],
-            "args" : ["main/sword/swordHit.mp3"]
+            "args" : ["main/sword/sfx/swordHit.mp3"]
         
         }],
         "hitboxes" : [{
             "type" : "melee",
-            "file" : "main/sword/sword.png",
+            "file" : "main/sword/images/sword.png",
             "dmg" : 1 ,
             "width" : 150,
             "height" : 35,
@@ -155,5 +155,47 @@
             }
         ],
         "tint" : "#FF7F7F"
+    },
+    "illusionary" : {
+        "title" : "ILLUSIONARY",
+        "file" : "main/illusionary/images/illusionary.png",
+        "atk" : 1,
+        "scl" : 1,
+        "speedCap" : 8,
+        "components": [{
+            "name" : "scaleComponent",
+            "tags" : ["onDamage"]
+        },
+        {
+            "name" : "soundComponent",
+            "tags" : ["onDamage"],
+            "args" : ["main/sword/sfx/swordHit.mp3"]
+        
+        }],
+        "hitboxes" : [{
+            "type" : "ranged",
+            "file" : "main/sword/images/sword.png",
+            "dmg" : 1 ,
+            "width" : 150,
+            "height" : 35,
+            "spinRate" : 0.005,
+            "shape" : "rect",
+            "active" : true,
+            "anchor_x" : -0.1,
+            "anchor_y" : 0.5
+
+        }],
+        "displayedStats" : [
+            {
+                "id" : "hpDisplay",
+                "label" : "Health: ",
+                "value" : 100
+            },
+                        {   
+                "id" : "atkDisplay",
+                "label" : "Attack: ",
+                "value" : 1
+            }
+        ]
     }
 }

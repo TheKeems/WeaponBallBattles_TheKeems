@@ -5,7 +5,7 @@ import { sound } from '@pixi/sound';
 
 
 type stats = "attack" | "defense"
-type hitboxType = "hitbox" | "melee"
+type hitboxType = "hitbox" | "melee" | "ranged"
 
 export interface Velocity {
   x: number;
@@ -312,6 +312,9 @@ export class Ball extends Container {
           }
           case "melee": {
             this.addHitbox(new Melee(this, key.file, key.dmg, key.width, key.height, key.spinRate, shapeConv[key.shape], key.active, key.anchor_x, key.anchor_y));
+            break;
+          }
+          case "ranged":{
             break;
           }
         }

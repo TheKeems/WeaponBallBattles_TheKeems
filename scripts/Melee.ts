@@ -17,7 +17,7 @@ export class Melee extends Hitbox {
         shape : hitboxShape,
         active : boolean,
         anchor : number,
-        a_2 : number = -1
+        anchor_y : number = -1
     ) {
         super(
             par,
@@ -28,7 +28,7 @@ export class Melee extends Hitbox {
             shape,
             active,
             anchor,
-            a_2,
+            anchor_y,
             
         )
 

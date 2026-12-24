@@ -6,8 +6,8 @@
             "inheritedMetaData": {},
             "transformData": {},
             "stats": {
-                "date": 1796696254347,
-                "duration": 27.434417009353638,
+                "date": 1798140366421,
+                "duration": 2.236250000074506,
                 "success": true
             }
         },
@@ -20,8 +20,8 @@
             "inheritedMetaData": {},
             "transformData": {},
             "stats": {
-                "date": 1796696254350,
-                "duration": 25.68904200196266,
+                "date": 1798140366421,
+                "duration": 2.132915999740362,
                 "success": true
             }
         },
@@ -34,11 +34,11 @@
             },
             "transformData": {},
             "stats": {
-                "date": 1796696254350,
-                "duration": 25.66899999976158,
+                "date": 1798140366421,
+                "duration": 2.1173750003799796,
                 "success": true
             },
-            "hash": "rSDE4w"
+            "hash": "5_14QQ"
         },
         ".assetpack/json/main{m}/balls.json": {
             "isFolder": false,
@@ -196,13 +196,13 @@
             },
             "transformData": {},
             "stats": {
-                "date": 1793923166424,
-                "duration": 0.031042009592056274,
+                "date": 1798135474810,
+                "duration": 3.0610830000000533,
                 "success": true
             }
         },
-        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/sword/sword.png": {
-            "isFolder": false,
+        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/sword/images": {
+            "isFolder": true,
             "parent": "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/sword",
             "metaData": {},
             "inheritedMetaData": {
@@ -210,104 +210,118 @@
             },
             "transformData": {},
             "stats": {
-                "date": 1793744916394,
-                "duration": 36.14079200000015,
+                "date": 1798135474810,
+                "duration": 3.017916000000014,
+                "success": true
+            }
+        },
+        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/sword/images/sword.png": {
+            "isFolder": false,
+            "parent": "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/sword/images",
+            "metaData": {},
+            "inheritedMetaData": {
+                "m": true
+            },
+            "transformData": {},
+            "stats": {
+                "date": 1798135474813,
+                "duration": 31.265791000000036,
                 "success": true
             },
             "hash": "InzCSg"
         },
-        ".assetpack/mipmap/main{m}/sword/sword.png": {
+        ".assetpack/mipmap/main{m}/sword/images/sword.png": {
             "isFolder": false,
-            "transformParent": "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/sword/sword.png",
+            "transformParent": "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/sword/images/sword.png",
             "metaData": {},
             "inheritedMetaData": {
                 "m": true
             },
             "transformData": {}
         },
-        ".assetpack/compress/main{m}/sword/sword.png": {
+        ".assetpack/compress/main{m}/sword/images/sword.png": {
             "isFolder": false,
-            "transformParent": ".assetpack/mipmap/main{m}/sword/sword.png",
+            "transformParent": ".assetpack/mipmap/main{m}/sword/images/sword.png",
             "metaData": {},
             "inheritedMetaData": {
                 "m": true
             },
             "transformData": {}
         },
-        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/public/assets/main/sword/sword.png": {
+        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/public/assets/main/sword/images/sword.png": {
             "isFolder": false,
-            "transformParent": ".assetpack/compress/main{m}/sword/sword.png",
+            "transformParent": ".assetpack/compress/main{m}/sword/images/sword.png",
             "metaData": {},
             "inheritedMetaData": {
                 "m": true
             },
             "transformData": {}
         },
-        ".assetpack/compress/main{m}/sword/sword.webp": {
+        ".assetpack/compress/main{m}/sword/images/sword.webp": {
             "isFolder": false,
-            "transformParent": ".assetpack/mipmap/main{m}/sword/sword.png",
+            "transformParent": ".assetpack/mipmap/main{m}/sword/images/sword.png",
             "metaData": {},
             "inheritedMetaData": {
                 "m": true
             },
             "transformData": {}
         },
-        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/public/assets/main/sword/sword.webp": {
+        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/public/assets/main/sword/images/sword.webp": {
             "isFolder": false,
-            "transformParent": ".assetpack/compress/main{m}/sword/sword.webp",
+            "transformParent": ".assetpack/compress/main{m}/sword/images/sword.webp",
             "metaData": {},
             "inheritedMetaData": {
                 "m": true
             },
             "transformData": {}
         },
-        ".assetpack/mipmap/main{m}/sword/sword@0.5x.png": {
+        ".assetpack/mipmap/main{m}/sword/images/sword@0.5x.png": {
             "isFolder": false,
-            "transformParent": "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/sword/sword.png",
+            "transformParent": "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/sword/images/sword.png",
             "metaData": {},
             "inheritedMetaData": {
                 "m": true
             },
             "transformData": {}
         },
-        ".assetpack/compress/main{m}/sword/sword@0.5x.png": {
+        ".assetpack/compress/main{m}/sword/images/sword@0.5x.png": {
             "isFolder": false,
-            "transformParent": ".assetpack/mipmap/main{m}/sword/sword@0.5x.png",
+            "transformParent": ".assetpack/mipmap/main{m}/sword/images/sword@0.5x.png",
             "metaData": {},
             "inheritedMetaData": {
                 "m": true
             },
             "transformData": {}
         },
-        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/public/assets/main/sword/sword@0.5x.png": {
+        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/public/assets/main/sword/images/sword@0.5x.png": {
             "isFolder": false,
-            "transformParent": ".assetpack/compress/main{m}/sword/sword@0.5x.png",
+            "transformParent": ".assetpack/compress/main{m}/sword/images/sword@0.5x.png",
             "metaData": {},
             "inheritedMetaData": {
                 "m": true
             },
             "transformData": {}
         },
-        ".assetpack/compress/main{m}/sword/sword@0.5x.webp": {
+        ".assetpack/compress/main{m}/sword/images/sword@0.5x.webp": {
             "isFolder": false,
-            "transformParent": ".assetpack/mipmap/main{m}/sword/sword@0.5x.png",
+            "transformParent": ".assetpack/mipmap/main{m}/sword/images/sword@0.5x.png",
             "metaData": {},
             "inheritedMetaData": {
                 "m": true
             },
             "transformData": {}
         },
-        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/public/assets/main/sword/sword@0.5x.webp": {
+        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/public/assets/main/sword/images/sword@0.5x.webp": {
             "isFolder": false,
-            "transformParent": ".assetpack/compress/main{m}/sword/sword@0.5x.webp",
+            "transformParent": ".assetpack/compress/main{m}/sword/images/sword@0.5x.webp",
             "metaData": {},
             "inheritedMetaData": {
                 "m": true
             },
             "transformData": {}
         },
-        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/sword/swordHit.mp3": {
-            "isFolder": false,
+        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/sword/sfx": {
+            "isFolder": true,
             "parent": "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/sword",
             "metaData": {},
             "inheritedMetaData": {
@@ -315,42 +329,56 @@
             },
             "transformData": {},
             "stats": {
-                "date": 1793923158866,
-                "duration": 784.0739579796791,
+                "date": 1798135474815,
+                "duration": 0.7629589999999098,
+                "success": true
+            }
+        },
+        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/sword/sfx/swordHit.mp3": {
+            "isFolder": false,
+            "parent": "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/sword/sfx",
+            "metaData": {},
+            "inheritedMetaData": {
+                "m": true
+            },
+            "transformData": {},
+            "stats": {
+                "date": 1798135474815,
+                "duration": 534.3781670000001,
                 "success": true
             },
             "hash": "r5ZA4g"
         },
-        ".assetpack/audio/main{m}/sword/swordHit.mp3": {
+        ".assetpack/audio/main{m}/sword/sfx/swordHit.mp3": {
             "isFolder": false,
-            "transformParent": "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/sword/swordHit.mp3",
+            "transformParent": "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/sword/sfx/swordHit.mp3",
             "metaData": {},
             "inheritedMetaData": {
                 "m": true
             },
             "transformData": {}
         },
-        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/public/assets/main/sword/swordHit.mp3": {
+        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/public/assets/main/sword/sfx/swordHit.mp3": {
             "isFolder": false,
-            "transformParent": ".assetpack/audio/main{m}/sword/swordHit.mp3",
+            "transformParent": ".assetpack/audio/main{m}/sword/sfx/swordHit.mp3",
             "metaData": {},
             "inheritedMetaData": {
                 "m": true
             },
             "transformData": {}
         },
-        ".assetpack/audio/main{m}/sword/swordHit.ogg": {
+        ".assetpack/audio/main{m}/sword/sfx/swordHit.ogg": {
             "isFolder": false,
-            "transformParent": "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/sword/swordHit.mp3",
+            "transformParent": "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/sword/sfx/swordHit.mp3",
             "metaData": {},
             "inheritedMetaData": {
                 "m": true
             },
             "transformData": {}
         },
-        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/public/assets/main/sword/swordHit.ogg": {
+        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/public/assets/main/sword/sfx/swordHit.ogg": {
             "isFolder": false,
-            "transformParent": ".assetpack/audio/main{m}/sword/swordHit.ogg",
+            "transformParent": ".assetpack/audio/main{m}/sword/sfx/swordHit.ogg",
             "metaData": {},
             "inheritedMetaData": {
                 "m": true
@@ -366,13 +394,13 @@
             },
             "transformData": {},
             "stats": {
-                "date": 1793923248469,
-                "duration": 0.40104198455810547,
+                "date": 1798135474815,
+                "duration": 0.1226249999999709,
                 "success": true
             }
         },
-        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/unarmed/unarmedHit.mp3": {
-            "isFolder": false,
+        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/unarmed/sfx": {
+            "isFolder": true,
             "parent": "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/unarmed",
             "metaData": {},
             "inheritedMetaData": {
@@ -380,66 +408,56 @@
             },
             "transformData": {},
             "stats": {
-                "date": 1793923248469,
-                "duration": 53.368416994810104,
+                "date": 1798135474815,
+                "duration": 0.3035409999999956,
                 "success": true
-            },
-            "hash": "WotZHQ"
+            }
         },
-        ".assetpack/audio/main{m}/unarmed/unarmedHit.mp3": {
+        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/unarmed/sfx/unarmedHit.mp3": {
             "isFolder": false,
-            "transformParent": "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/unarmed/unarmedHit.mp3",
-            "metaData": {},
-            "inheritedMetaData": {
-                "m": true
-            },
-            "transformData": {}
-        },
-        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/public/assets/main/unarmed/unarmedHit.mp3": {
-            "isFolder": false,
-            "transformParent": ".assetpack/audio/main{m}/unarmed/unarmedHit.mp3",
-            "metaData": {},
-            "inheritedMetaData": {
-                "m": true
-            },
-            "transformData": {}
-        },
-        ".assetpack/audio/main{m}/unarmed/unarmedHit.ogg": {
-            "isFolder": false,
-            "transformParent": "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/unarmed/unarmedHit.mp3",
-            "metaData": {},
-            "inheritedMetaData": {
-                "m": true
-            },
-            "transformData": {}
-        },
-        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/public/assets/main/unarmed/unarmedHit.ogg": {
-            "isFolder": false,
-            "transformParent": ".assetpack/audio/main{m}/unarmed/unarmedHit.ogg",
-            "metaData": {},
-            "inheritedMetaData": {
-                "m": true
-            },
-            "transformData": {}
-        },
-        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/unarmed.svg": {
-            "isFolder": false,
-            "parent": "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}",
+            "parent": "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/unarmed/sfx",
             "metaData": {},
             "inheritedMetaData": {
                 "m": true
             },
             "transformData": {},
             "stats": {
-                "date": 1792630877713,
-                "duration": 1.4472089999999298,
+                "date": 1798135474816,
+                "duration": 546.6289999999999,
                 "success": true
             },
-            "hash": "FMd9IA"
+            "hash": "WotZHQ"
         },
-        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/public/assets/main/unarmed.svg": {
+        ".assetpack/audio/main{m}/unarmed/sfx/unarmedHit.mp3": {
             "isFolder": false,
-            "transformParent": "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/unarmed.svg",
+            "transformParent": "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/unarmed/sfx/unarmedHit.mp3",
+            "metaData": {},
+            "inheritedMetaData": {
+                "m": true
+            },
+            "transformData": {}
+        },
+        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/public/assets/main/unarmed/sfx/unarmedHit.mp3": {
+            "isFolder": false,
+            "transformParent": ".assetpack/audio/main{m}/unarmed/sfx/unarmedHit.mp3",
+            "metaData": {},
+            "inheritedMetaData": {
+                "m": true
+            },
+            "transformData": {}
+        },
+        ".assetpack/audio/main{m}/unarmed/sfx/unarmedHit.ogg": {
+            "isFolder": false,
+            "transformParent": "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/unarmed/sfx/unarmedHit.mp3",
+            "metaData": {},
+            "inheritedMetaData": {
+                "m": true
+            },
+            "transformData": {}
+        },
+        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/public/assets/main/unarmed/sfx/unarmedHit.ogg": {
+            "isFolder": false,
+            "transformParent": ".assetpack/audio/main{m}/unarmed/sfx/unarmedHit.ogg",
             "metaData": {},
             "inheritedMetaData": {
                 "m": true
@@ -455,13 +473,13 @@
             },
             "transformData": {},
             "stats": {
-                "date": 1793926383075,
-                "duration": 18.331750005483627,
+                "date": 1798135495907,
+                "duration": 0.055457999998907326,
                 "success": true
             }
         },
-        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/verity/ask me anything.mp3": {
-            "isFolder": false,
+        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/verity/images": {
+            "isFolder": true,
             "parent": "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/verity",
             "metaData": {},
             "inheritedMetaData": {
@@ -469,569 +487,433 @@
             },
             "transformData": {},
             "stats": {
-                "date": 1793926383075,
-                "duration": 232.4167079925537,
+                "date": 1798135495907,
+                "duration": 0.04399999999805004,
                 "success": true
-            },
-            "hash": "x85OIQ"
+            }
         },
-        ".assetpack/audio/main{m}/verity/ask me anything.mp3": {
+        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/verity/images/cruelty.png": {
             "isFolder": false,
-            "transformParent": "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/verity/ask me anything.mp3",
-            "metaData": {},
-            "inheritedMetaData": {
-                "m": true
-            },
-            "transformData": {}
-        },
-        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/public/assets/main/verity/ask me anything.mp3": {
-            "isFolder": false,
-            "transformParent": ".assetpack/audio/main{m}/verity/ask me anything.mp3",
-            "metaData": {},
-            "inheritedMetaData": {
-                "m": true
-            },
-            "transformData": {}
-        },
-        ".assetpack/audio/main{m}/verity/ask me anything.ogg": {
-            "isFolder": false,
-            "transformParent": "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/verity/ask me anything.mp3",
-            "metaData": {},
-            "inheritedMetaData": {
-                "m": true
-            },
-            "transformData": {}
-        },
-        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/public/assets/main/verity/ask me anything.ogg": {
-            "isFolder": false,
-            "transformParent": ".assetpack/audio/main{m}/verity/ask me anything.ogg",
-            "metaData": {},
-            "inheritedMetaData": {
-                "m": true
-            },
-            "transformData": {}
-        },
-        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/verity/cruelty.png": {
-            "isFolder": false,
-            "parent": "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/verity",
+            "parent": "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/verity/images",
             "metaData": {},
             "inheritedMetaData": {
                 "m": true
             },
             "transformData": {},
             "stats": {
-                "date": 1793924166440,
-                "duration": 34.375375002622604,
+                "date": 1798135474816,
+                "duration": 36.980792000000065,
                 "success": true
             },
             "hash": "7jZz"
         },
-        ".assetpack/mipmap/main{m}/verity/cruelty.png": {
+        ".assetpack/mipmap/main{m}/verity/images/cruelty.png": {
             "isFolder": false,
-            "transformParent": "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/verity/cruelty.png",
+            "transformParent": "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/verity/images/cruelty.png",
             "metaData": {},
             "inheritedMetaData": {
                 "m": true
             },
             "transformData": {}
         },
-        ".assetpack/compress/main{m}/verity/cruelty.png": {
+        ".assetpack/compress/main{m}/verity/images/cruelty.png": {
             "isFolder": false,
-            "transformParent": ".assetpack/mipmap/main{m}/verity/cruelty.png",
+            "transformParent": ".assetpack/mipmap/main{m}/verity/images/cruelty.png",
             "metaData": {},
             "inheritedMetaData": {
                 "m": true
             },
             "transformData": {}
         },
-        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/public/assets/main/verity/cruelty.png": {
+        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/public/assets/main/verity/images/cruelty.png": {
             "isFolder": false,
-            "transformParent": ".assetpack/compress/main{m}/verity/cruelty.png",
+            "transformParent": ".assetpack/compress/main{m}/verity/images/cruelty.png",
             "metaData": {},
             "inheritedMetaData": {
                 "m": true
             },
             "transformData": {}
         },
-        ".assetpack/compress/main{m}/verity/cruelty.webp": {
+        ".assetpack/compress/main{m}/verity/images/cruelty.webp": {
             "isFolder": false,
-            "transformParent": ".assetpack/mipmap/main{m}/verity/cruelty.png",
+            "transformParent": ".assetpack/mipmap/main{m}/verity/images/cruelty.png",
             "metaData": {},
             "inheritedMetaData": {
                 "m": true
             },
             "transformData": {}
         },
-        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/public/assets/main/verity/cruelty.webp": {
+        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/public/assets/main/verity/images/cruelty.webp": {
             "isFolder": false,
-            "transformParent": ".assetpack/compress/main{m}/verity/cruelty.webp",
+            "transformParent": ".assetpack/compress/main{m}/verity/images/cruelty.webp",
             "metaData": {},
             "inheritedMetaData": {
                 "m": true
             },
             "transformData": {}
         },
-        ".assetpack/mipmap/main{m}/verity/cruelty@0.5x.png": {
+        ".assetpack/mipmap/main{m}/verity/images/cruelty@0.5x.png": {
             "isFolder": false,
-            "transformParent": "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/verity/cruelty.png",
+            "transformParent": "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/verity/images/cruelty.png",
             "metaData": {},
             "inheritedMetaData": {
                 "m": true
             },
             "transformData": {}
         },
-        ".assetpack/compress/main{m}/verity/cruelty@0.5x.png": {
+        ".assetpack/compress/main{m}/verity/images/cruelty@0.5x.png": {
             "isFolder": false,
-            "transformParent": ".assetpack/mipmap/main{m}/verity/cruelty@0.5x.png",
+            "transformParent": ".assetpack/mipmap/main{m}/verity/images/cruelty@0.5x.png",
             "metaData": {},
             "inheritedMetaData": {
                 "m": true
             },
             "transformData": {}
         },
-        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/public/assets/main/verity/cruelty@0.5x.png": {
+        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/public/assets/main/verity/images/cruelty@0.5x.png": {
             "isFolder": false,
-            "transformParent": ".assetpack/compress/main{m}/verity/cruelty@0.5x.png",
+            "transformParent": ".assetpack/compress/main{m}/verity/images/cruelty@0.5x.png",
             "metaData": {},
             "inheritedMetaData": {
                 "m": true
             },
             "transformData": {}
         },
-        ".assetpack/compress/main{m}/verity/cruelty@0.5x.webp": {
+        ".assetpack/compress/main{m}/verity/images/cruelty@0.5x.webp": {
             "isFolder": false,
-            "transformParent": ".assetpack/mipmap/main{m}/verity/cruelty@0.5x.png",
+            "transformParent": ".assetpack/mipmap/main{m}/verity/images/cruelty@0.5x.png",
             "metaData": {},
             "inheritedMetaData": {
                 "m": true
             },
             "transformData": {}
         },
-        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/public/assets/main/verity/cruelty@0.5x.webp": {
+        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/public/assets/main/verity/images/cruelty@0.5x.webp": {
             "isFolder": false,
-            "transformParent": ".assetpack/compress/main{m}/verity/cruelty@0.5x.webp",
+            "transformParent": ".assetpack/compress/main{m}/verity/images/cruelty@0.5x.webp",
             "metaData": {},
             "inheritedMetaData": {
                 "m": true
             },
             "transformData": {}
         },
-        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/verity/falsity.png": {
+        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/verity/images/falsity.png": {
             "isFolder": false,
-            "parent": "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/verity",
+            "parent": "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/verity/images",
             "metaData": {},
             "inheritedMetaData": {
                 "m": true
             },
             "transformData": {},
             "stats": {
-                "date": 1793924166441,
-                "duration": 34.80399999022484,
+                "date": 1798135474816,
+                "duration": 41.490999999999985,
                 "success": true
             },
             "hash": "sj8jzg"
         },
-        ".assetpack/mipmap/main{m}/verity/falsity.png": {
+        ".assetpack/mipmap/main{m}/verity/images/falsity.png": {
             "isFolder": false,
-            "transformParent": "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/verity/falsity.png",
+            "transformParent": "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/verity/images/falsity.png",
             "metaData": {},
             "inheritedMetaData": {
                 "m": true
             },
             "transformData": {}
         },
-        ".assetpack/compress/main{m}/verity/falsity.png": {
+        ".assetpack/compress/main{m}/verity/images/falsity.png": {
             "isFolder": false,
-            "transformParent": ".assetpack/mipmap/main{m}/verity/falsity.png",
+            "transformParent": ".assetpack/mipmap/main{m}/verity/images/falsity.png",
             "metaData": {},
             "inheritedMetaData": {
                 "m": true
             },
             "transformData": {}
         },
-        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/public/assets/main/verity/falsity.png": {
+        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/public/assets/main/verity/images/falsity.png": {
             "isFolder": false,
-            "transformParent": ".assetpack/compress/main{m}/verity/falsity.png",
+            "transformParent": ".assetpack/compress/main{m}/verity/images/falsity.png",
             "metaData": {},
             "inheritedMetaData": {
                 "m": true
             },
             "transformData": {}
         },
-        ".assetpack/compress/main{m}/verity/falsity.webp": {
+        ".assetpack/compress/main{m}/verity/images/falsity.webp": {
             "isFolder": false,
-            "transformParent": ".assetpack/mipmap/main{m}/verity/falsity.png",
+            "transformParent": ".assetpack/mipmap/main{m}/verity/images/falsity.png",
             "metaData": {},
             "inheritedMetaData": {
                 "m": true
             },
             "transformData": {}
         },
-        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/public/assets/main/verity/falsity.webp": {
+        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/public/assets/main/verity/images/falsity.webp": {
             "isFolder": false,
-            "transformParent": ".assetpack/compress/main{m}/verity/falsity.webp",
+            "transformParent": ".assetpack/compress/main{m}/verity/images/falsity.webp",
             "metaData": {},
             "inheritedMetaData": {
                 "m": true
             },
             "transformData": {}
         },
-        ".assetpack/mipmap/main{m}/verity/falsity@0.5x.png": {
+        ".assetpack/mipmap/main{m}/verity/images/falsity@0.5x.png": {
             "isFolder": false,
-            "transformParent": "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/verity/falsity.png",
+            "transformParent": "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/verity/images/falsity.png",
             "metaData": {},
             "inheritedMetaData": {
                 "m": true
             },
             "transformData": {}
         },
-        ".assetpack/compress/main{m}/verity/falsity@0.5x.png": {
+        ".assetpack/compress/main{m}/verity/images/falsity@0.5x.png": {
             "isFolder": false,
-            "transformParent": ".assetpack/mipmap/main{m}/verity/falsity@0.5x.png",
+            "transformParent": ".assetpack/mipmap/main{m}/verity/images/falsity@0.5x.png",
             "metaData": {},
             "inheritedMetaData": {
                 "m": true
             },
             "transformData": {}
         },
-        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/public/assets/main/verity/falsity@0.5x.png": {
+        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/public/assets/main/verity/images/falsity@0.5x.png": {
             "isFolder": false,
-            "transformParent": ".assetpack/compress/main{m}/verity/falsity@0.5x.png",
+            "transformParent": ".assetpack/compress/main{m}/verity/images/falsity@0.5x.png",
             "metaData": {},
             "inheritedMetaData": {
                 "m": true
             },
             "transformData": {}
         },
-        ".assetpack/compress/main{m}/verity/falsity@0.5x.webp": {
+        ".assetpack/compress/main{m}/verity/images/falsity@0.5x.webp": {
             "isFolder": false,
-            "transformParent": ".assetpack/mipmap/main{m}/verity/falsity@0.5x.png",
+            "transformParent": ".assetpack/mipmap/main{m}/verity/images/falsity@0.5x.png",
             "metaData": {},
             "inheritedMetaData": {
                 "m": true
             },
             "transformData": {}
         },
-        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/public/assets/main/verity/falsity@0.5x.webp": {
+        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/public/assets/main/verity/images/falsity@0.5x.webp": {
             "isFolder": false,
-            "transformParent": ".assetpack/compress/main{m}/verity/falsity@0.5x.webp",
+            "transformParent": ".assetpack/compress/main{m}/verity/images/falsity@0.5x.webp",
             "metaData": {},
             "inheritedMetaData": {
                 "m": true
             },
             "transformData": {}
         },
-        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/verity/hey.mp3": {
+        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/verity/images/lovity.png": {
             "isFolder": false,
-            "parent": "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/verity",
+            "parent": "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/verity/images",
             "metaData": {},
             "inheritedMetaData": {
                 "m": true
             },
             "transformData": {},
             "stats": {
-                "date": 1793926383091,
-                "duration": 209.06029200553894,
-                "success": true
-            },
-            "hash": "Ud3rdQ"
-        },
-        ".assetpack/audio/main{m}/verity/hey.mp3": {
-            "isFolder": false,
-            "transformParent": "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/verity/hey.mp3",
-            "metaData": {},
-            "inheritedMetaData": {
-                "m": true
-            },
-            "transformData": {}
-        },
-        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/public/assets/main/verity/hey.mp3": {
-            "isFolder": false,
-            "transformParent": ".assetpack/audio/main{m}/verity/hey.mp3",
-            "metaData": {},
-            "inheritedMetaData": {
-                "m": true
-            },
-            "transformData": {}
-        },
-        ".assetpack/audio/main{m}/verity/hey.ogg": {
-            "isFolder": false,
-            "transformParent": "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/verity/hey.mp3",
-            "metaData": {},
-            "inheritedMetaData": {
-                "m": true
-            },
-            "transformData": {}
-        },
-        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/public/assets/main/verity/hey.ogg": {
-            "isFolder": false,
-            "transformParent": ".assetpack/audio/main{m}/verity/hey.ogg",
-            "metaData": {},
-            "inheritedMetaData": {
-                "m": true
-            },
-            "transformData": {}
-        },
-        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/verity/i know about a million things.mp3": {
-            "isFolder": false,
-            "parent": "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/verity",
-            "metaData": {},
-            "inheritedMetaData": {
-                "m": true
-            },
-            "transformData": {},
-            "stats": {
-                "date": 1793926383093,
-                "duration": 221.44350001215935,
-                "success": true
-            },
-            "hash": "rltTtg"
-        },
-        ".assetpack/audio/main{m}/verity/i know about a million things.mp3": {
-            "isFolder": false,
-            "transformParent": "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/verity/i know about a million things.mp3",
-            "metaData": {},
-            "inheritedMetaData": {
-                "m": true
-            },
-            "transformData": {}
-        },
-        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/public/assets/main/verity/i know about a million things.mp3": {
-            "isFolder": false,
-            "transformParent": ".assetpack/audio/main{m}/verity/i know about a million things.mp3",
-            "metaData": {},
-            "inheritedMetaData": {
-                "m": true
-            },
-            "transformData": {}
-        },
-        ".assetpack/audio/main{m}/verity/i know about a million things.ogg": {
-            "isFolder": false,
-            "transformParent": "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/verity/i know about a million things.mp3",
-            "metaData": {},
-            "inheritedMetaData": {
-                "m": true
-            },
-            "transformData": {}
-        },
-        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/public/assets/main/verity/i know about a million things.ogg": {
-            "isFolder": false,
-            "transformParent": ".assetpack/audio/main{m}/verity/i know about a million things.ogg",
-            "metaData": {},
-            "inheritedMetaData": {
-                "m": true
-            },
-            "transformData": {}
-        },
-        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/verity/its me.mp3": {
-            "isFolder": false,
-            "parent": "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/verity",
-            "metaData": {},
-            "inheritedMetaData": {
-                "m": true
-            },
-            "transformData": {},
-            "stats": {
-                "date": 1793926383096,
-                "duration": 207.50341701507568,
-                "success": true
-            },
-            "hash": "bcm8TA"
-        },
-        ".assetpack/audio/main{m}/verity/its me.mp3": {
-            "isFolder": false,
-            "transformParent": "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/verity/its me.mp3",
-            "metaData": {},
-            "inheritedMetaData": {
-                "m": true
-            },
-            "transformData": {}
-        },
-        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/public/assets/main/verity/its me.mp3": {
-            "isFolder": false,
-            "transformParent": ".assetpack/audio/main{m}/verity/its me.mp3",
-            "metaData": {},
-            "inheritedMetaData": {
-                "m": true
-            },
-            "transformData": {}
-        },
-        ".assetpack/audio/main{m}/verity/its me.ogg": {
-            "isFolder": false,
-            "transformParent": "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/verity/its me.mp3",
-            "metaData": {},
-            "inheritedMetaData": {
-                "m": true
-            },
-            "transformData": {}
-        },
-        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/public/assets/main/verity/its me.ogg": {
-            "isFolder": false,
-            "transformParent": ".assetpack/audio/main{m}/verity/its me.ogg",
-            "metaData": {},
-            "inheritedMetaData": {
-                "m": true
-            },
-            "transformData": {}
-        },
-        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/verity/its verity.mp3": {
-            "isFolder": false,
-            "parent": "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/verity",
-            "metaData": {},
-            "inheritedMetaData": {
-                "m": true
-            },
-            "transformData": {},
-            "stats": {
-                "date": 1793926383097,
-                "duration": 205.91591700911522,
-                "success": true
-            },
-            "hash": "GvtoCA"
-        },
-        ".assetpack/audio/main{m}/verity/its verity.mp3": {
-            "isFolder": false,
-            "transformParent": "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/verity/its verity.mp3",
-            "metaData": {},
-            "inheritedMetaData": {
-                "m": true
-            },
-            "transformData": {}
-        },
-        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/public/assets/main/verity/its verity.mp3": {
-            "isFolder": false,
-            "transformParent": ".assetpack/audio/main{m}/verity/its verity.mp3",
-            "metaData": {},
-            "inheritedMetaData": {
-                "m": true
-            },
-            "transformData": {}
-        },
-        ".assetpack/audio/main{m}/verity/its verity.ogg": {
-            "isFolder": false,
-            "transformParent": "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/verity/its verity.mp3",
-            "metaData": {},
-            "inheritedMetaData": {
-                "m": true
-            },
-            "transformData": {}
-        },
-        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/public/assets/main/verity/its verity.ogg": {
-            "isFolder": false,
-            "transformParent": ".assetpack/audio/main{m}/verity/its verity.ogg",
-            "metaData": {},
-            "inheritedMetaData": {
-                "m": true
-            },
-            "transformData": {}
-        },
-        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/verity/lovity.png": {
-            "isFolder": false,
-            "parent": "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/verity",
-            "metaData": {},
-            "inheritedMetaData": {
-                "m": true
-            },
-            "transformData": {},
-            "stats": {
-                "date": 1793924166441,
-                "duration": 35.04333299398422,
+                "date": 1798135474844,
+                "duration": 34.06220899999994,
                 "success": true
             },
             "hash": "Kqe_Ag"
         },
-        ".assetpack/mipmap/main{m}/verity/lovity.png": {
+        ".assetpack/mipmap/main{m}/verity/images/lovity.png": {
             "isFolder": false,
-            "transformParent": "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/verity/lovity.png",
+            "transformParent": "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/verity/images/lovity.png",
             "metaData": {},
             "inheritedMetaData": {
                 "m": true
             },
             "transformData": {}
         },
-        ".assetpack/compress/main{m}/verity/lovity.png": {
+        ".assetpack/compress/main{m}/verity/images/lovity.png": {
             "isFolder": false,
-            "transformParent": ".assetpack/mipmap/main{m}/verity/lovity.png",
+            "transformParent": ".assetpack/mipmap/main{m}/verity/images/lovity.png",
             "metaData": {},
             "inheritedMetaData": {
                 "m": true
             },
             "transformData": {}
         },
-        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/public/assets/main/verity/lovity.png": {
+        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/public/assets/main/verity/images/lovity.png": {
             "isFolder": false,
-            "transformParent": ".assetpack/compress/main{m}/verity/lovity.png",
+            "transformParent": ".assetpack/compress/main{m}/verity/images/lovity.png",
             "metaData": {},
             "inheritedMetaData": {
                 "m": true
             },
             "transformData": {}
         },
-        ".assetpack/compress/main{m}/verity/lovity.webp": {
+        ".assetpack/compress/main{m}/verity/images/lovity.webp": {
             "isFolder": false,
-            "transformParent": ".assetpack/mipmap/main{m}/verity/lovity.png",
+            "transformParent": ".assetpack/mipmap/main{m}/verity/images/lovity.png",
             "metaData": {},
             "inheritedMetaData": {
                 "m": true
             },
             "transformData": {}
         },
-        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/public/assets/main/verity/lovity.webp": {
+        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/public/assets/main/verity/images/lovity.webp": {
             "isFolder": false,
-            "transformParent": ".assetpack/compress/main{m}/verity/lovity.webp",
+            "transformParent": ".assetpack/compress/main{m}/verity/images/lovity.webp",
             "metaData": {},
             "inheritedMetaData": {
                 "m": true
             },
             "transformData": {}
         },
-        ".assetpack/mipmap/main{m}/verity/lovity@0.5x.png": {
+        ".assetpack/mipmap/main{m}/verity/images/lovity@0.5x.png": {
             "isFolder": false,
-            "transformParent": "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/verity/lovity.png",
+            "transformParent": "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/verity/images/lovity.png",
             "metaData": {},
             "inheritedMetaData": {
                 "m": true
             },
             "transformData": {}
         },
-        ".assetpack/compress/main{m}/verity/lovity@0.5x.png": {
+        ".assetpack/compress/main{m}/verity/images/lovity@0.5x.png": {
             "isFolder": false,
-            "transformParent": ".assetpack/mipmap/main{m}/verity/lovity@0.5x.png",
+            "transformParent": ".assetpack/mipmap/main{m}/verity/images/lovity@0.5x.png",
             "metaData": {},
             "inheritedMetaData": {
                 "m": true
             },
             "transformData": {}
         },
-        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/public/assets/main/verity/lovity@0.5x.png": {
+        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/public/assets/main/verity/images/lovity@0.5x.png": {
             "isFolder": false,
-            "transformParent": ".assetpack/compress/main{m}/verity/lovity@0.5x.png",
+            "transformParent": ".assetpack/compress/main{m}/verity/images/lovity@0.5x.png",
             "metaData": {},
             "inheritedMetaData": {
                 "m": true
             },
             "transformData": {}
         },
-        ".assetpack/compress/main{m}/verity/lovity@0.5x.webp": {
+        ".assetpack/compress/main{m}/verity/images/lovity@0.5x.webp": {
             "isFolder": false,
-            "transformParent": ".assetpack/mipmap/main{m}/verity/lovity@0.5x.png",
+            "transformParent": ".assetpack/mipmap/main{m}/verity/images/lovity@0.5x.png",
             "metaData": {},
             "inheritedMetaData": {
                 "m": true
             },
             "transformData": {}
         },
-        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/public/assets/main/verity/lovity@0.5x.webp": {
+        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/public/assets/main/verity/images/lovity@0.5x.webp": {
             "isFolder": false,
-            "transformParent": ".assetpack/compress/main{m}/verity/lovity@0.5x.webp",
+            "transformParent": ".assetpack/compress/main{m}/verity/images/lovity@0.5x.webp",
             "metaData": {},
             "inheritedMetaData": {
                 "m": true
             },
             "transformData": {}
         },
-        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/verity/verity.png": {
+        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/verity/images/verity.png": {
             "isFolder": false,
+            "parent": "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/verity/images",
+            "metaData": {},
+            "inheritedMetaData": {
+                "m": true
+            },
+            "transformData": {},
+            "stats": {
+                "date": 1798135474853,
+                "duration": 85.08774999999991,
+                "success": true
+            },
+            "hash": "ZKX3sQ"
+        },
+        ".assetpack/mipmap/main{m}/verity/images/verity.png": {
+            "isFolder": false,
+            "transformParent": "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/verity/images/verity.png",
+            "metaData": {},
+            "inheritedMetaData": {
+                "m": true
+            },
+            "transformData": {}
+        },
+        ".assetpack/compress/main{m}/verity/images/verity.png": {
+            "isFolder": false,
+            "transformParent": ".assetpack/mipmap/main{m}/verity/images/verity.png",
+            "metaData": {},
+            "inheritedMetaData": {
+                "m": true
+            },
+            "transformData": {}
+        },
+        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/public/assets/main/verity/images/verity.png": {
+            "isFolder": false,
+            "transformParent": ".assetpack/compress/main{m}/verity/images/verity.png",
+            "metaData": {},
+            "inheritedMetaData": {
+                "m": true
+            },
+            "transformData": {}
+        },
+        ".assetpack/compress/main{m}/verity/images/verity.webp": {
+            "isFolder": false,
+            "transformParent": ".assetpack/mipmap/main{m}/verity/images/verity.png",
+            "metaData": {},
+            "inheritedMetaData": {
+                "m": true
+            },
+            "transformData": {}
+        },
+        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/public/assets/main/verity/images/verity.webp": {
+            "isFolder": false,
+            "transformParent": ".assetpack/compress/main{m}/verity/images/verity.webp",
+            "metaData": {},
+            "inheritedMetaData": {
+                "m": true
+            },
+            "transformData": {}
+        },
+        ".assetpack/mipmap/main{m}/verity/images/verity@0.5x.png": {
+            "isFolder": false,
+            "transformParent": "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/verity/images/verity.png",
+            "metaData": {},
+            "inheritedMetaData": {
+                "m": true
+            },
+            "transformData": {}
+        },
+        ".assetpack/compress/main{m}/verity/images/verity@0.5x.png": {
+            "isFolder": false,
+            "transformParent": ".assetpack/mipmap/main{m}/verity/images/verity@0.5x.png",
+            "metaData": {},
+            "inheritedMetaData": {
+                "m": true
+            },
+            "transformData": {}
+        },
+        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/public/assets/main/verity/images/verity@0.5x.png": {
+            "isFolder": false,
+            "transformParent": ".assetpack/compress/main{m}/verity/images/verity@0.5x.png",
+            "metaData": {},
+            "inheritedMetaData": {
+                "m": true
+            },
+            "transformData": {}
+        },
+        ".assetpack/compress/main{m}/verity/images/verity@0.5x.webp": {
+            "isFolder": false,
+            "transformParent": ".assetpack/mipmap/main{m}/verity/images/verity@0.5x.png",
+            "metaData": {},
+            "inheritedMetaData": {
+                "m": true
+            },
+            "transformData": {}
+        },
+        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/public/assets/main/verity/images/verity@0.5x.webp": {
+            "isFolder": false,
+            "transformParent": ".assetpack/compress/main{m}/verity/images/verity@0.5x.webp",
+            "metaData": {},
+            "inheritedMetaData": {
+                "m": true
+            },
+            "transformData": {}
+        },
+        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/verity/sfx": {
+            "isFolder": true,
             "parent": "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/verity",
             "metaData": {},
             "inheritedMetaData": {
@@ -1039,96 +921,512 @@
             },
             "transformData": {},
             "stats": {
-                "date": 1793924166441,
-                "duration": 34.4789579808712,
+                "date": 1798135495907,
+                "duration": 0.03304100000241306,
+                "success": true
+            }
+        },
+        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/verity/sfx/hey.mp3": {
+            "isFolder": false,
+            "parent": "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/verity/sfx",
+            "metaData": {},
+            "inheritedMetaData": {
+                "m": true
+            },
+            "transformData": {},
+            "stats": {
+                "date": 1798135474878,
+                "duration": 562.0180420000002,
                 "success": true
             },
-            "hash": "ZKX3sQ"
+            "hash": "Ud3rdQ"
         },
-        ".assetpack/mipmap/main{m}/verity/verity.png": {
+        ".assetpack/audio/main{m}/verity/sfx/hey.mp3": {
             "isFolder": false,
-            "transformParent": "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/verity/verity.png",
+            "transformParent": "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/verity/sfx/hey.mp3",
             "metaData": {},
             "inheritedMetaData": {
                 "m": true
             },
             "transformData": {}
         },
-        ".assetpack/compress/main{m}/verity/verity.png": {
+        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/public/assets/main/verity/sfx/hey.mp3": {
             "isFolder": false,
-            "transformParent": ".assetpack/mipmap/main{m}/verity/verity.png",
+            "transformParent": ".assetpack/audio/main{m}/verity/sfx/hey.mp3",
             "metaData": {},
             "inheritedMetaData": {
                 "m": true
             },
             "transformData": {}
         },
-        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/public/assets/main/verity/verity.png": {
+        ".assetpack/audio/main{m}/verity/sfx/hey.ogg": {
             "isFolder": false,
-            "transformParent": ".assetpack/compress/main{m}/verity/verity.png",
+            "transformParent": "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/verity/sfx/hey.mp3",
             "metaData": {},
             "inheritedMetaData": {
                 "m": true
             },
             "transformData": {}
         },
-        ".assetpack/compress/main{m}/verity/verity.webp": {
+        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/public/assets/main/verity/sfx/hey.ogg": {
             "isFolder": false,
-            "transformParent": ".assetpack/mipmap/main{m}/verity/verity.png",
+            "transformParent": ".assetpack/audio/main{m}/verity/sfx/hey.ogg",
             "metaData": {},
             "inheritedMetaData": {
                 "m": true
             },
             "transformData": {}
         },
-        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/public/assets/main/verity/verity.webp": {
+        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/verity/sfx/i know about a million things.mp3": {
             "isFolder": false,
-            "transformParent": ".assetpack/compress/main{m}/verity/verity.webp",
+            "parent": "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/verity/sfx",
+            "metaData": {},
+            "inheritedMetaData": {
+                "m": true
+            },
+            "transformData": {},
+            "stats": {
+                "date": 1798135474938,
+                "duration": 556.4157919999998,
+                "success": true
+            },
+            "hash": "rltTtg"
+        },
+        ".assetpack/audio/main{m}/verity/sfx/i know about a million things.mp3": {
+            "isFolder": false,
+            "transformParent": "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/verity/sfx/i know about a million things.mp3",
             "metaData": {},
             "inheritedMetaData": {
                 "m": true
             },
             "transformData": {}
         },
-        ".assetpack/mipmap/main{m}/verity/verity@0.5x.png": {
+        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/public/assets/main/verity/sfx/i know about a million things.mp3": {
             "isFolder": false,
-            "transformParent": "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/verity/verity.png",
+            "transformParent": ".assetpack/audio/main{m}/verity/sfx/i know about a million things.mp3",
             "metaData": {},
             "inheritedMetaData": {
                 "m": true
             },
             "transformData": {}
         },
-        ".assetpack/compress/main{m}/verity/verity@0.5x.png": {
+        ".assetpack/audio/main{m}/verity/sfx/i know about a million things.ogg": {
             "isFolder": false,
-            "transformParent": ".assetpack/mipmap/main{m}/verity/verity@0.5x.png",
+            "transformParent": "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/verity/sfx/i know about a million things.mp3",
             "metaData": {},
             "inheritedMetaData": {
                 "m": true
             },
             "transformData": {}
         },
-        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/public/assets/main/verity/verity@0.5x.png": {
+        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/public/assets/main/verity/sfx/i know about a million things.ogg": {
             "isFolder": false,
-            "transformParent": ".assetpack/compress/main{m}/verity/verity@0.5x.png",
+            "transformParent": ".assetpack/audio/main{m}/verity/sfx/i know about a million things.ogg",
             "metaData": {},
             "inheritedMetaData": {
                 "m": true
             },
             "transformData": {}
         },
-        ".assetpack/compress/main{m}/verity/verity@0.5x.webp": {
+        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/verity/sfx/its me.mp3": {
             "isFolder": false,
-            "transformParent": ".assetpack/mipmap/main{m}/verity/verity@0.5x.png",
+            "parent": "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/verity/sfx",
+            "metaData": {},
+            "inheritedMetaData": {
+                "m": true
+            },
+            "transformData": {},
+            "stats": {
+                "date": 1798135475349,
+                "duration": 21.54650000000038,
+                "success": true
+            },
+            "hash": "bcm8TA"
+        },
+        ".assetpack/audio/main{m}/verity/sfx/its me.mp3": {
+            "isFolder": false,
+            "transformParent": "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/verity/sfx/its me.mp3",
             "metaData": {},
             "inheritedMetaData": {
                 "m": true
             },
             "transformData": {}
         },
-        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/public/assets/main/verity/verity@0.5x.webp": {
+        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/public/assets/main/verity/sfx/its me.mp3": {
             "isFolder": false,
-            "transformParent": ".assetpack/compress/main{m}/verity/verity@0.5x.webp",
+            "transformParent": ".assetpack/audio/main{m}/verity/sfx/its me.mp3",
+            "metaData": {},
+            "inheritedMetaData": {
+                "m": true
+            },
+            "transformData": {}
+        },
+        ".assetpack/audio/main{m}/verity/sfx/its me.ogg": {
+            "isFolder": false,
+            "transformParent": "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/verity/sfx/its me.mp3",
+            "metaData": {},
+            "inheritedMetaData": {
+                "m": true
+            },
+            "transformData": {}
+        },
+        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/public/assets/main/verity/sfx/its me.ogg": {
+            "isFolder": false,
+            "transformParent": ".assetpack/audio/main{m}/verity/sfx/its me.ogg",
+            "metaData": {},
+            "inheritedMetaData": {
+                "m": true
+            },
+            "transformData": {}
+        },
+        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/verity/sfx/its verity.mp3": {
+            "isFolder": false,
+            "parent": "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/verity/sfx",
+            "metaData": {},
+            "inheritedMetaData": {
+                "m": true
+            },
+            "transformData": {},
+            "stats": {
+                "date": 1798135475362,
+                "duration": 20.579541999999947,
+                "success": true
+            },
+            "hash": "GvtoCA"
+        },
+        ".assetpack/audio/main{m}/verity/sfx/its verity.mp3": {
+            "isFolder": false,
+            "transformParent": "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/verity/sfx/its verity.mp3",
+            "metaData": {},
+            "inheritedMetaData": {
+                "m": true
+            },
+            "transformData": {}
+        },
+        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/public/assets/main/verity/sfx/its verity.mp3": {
+            "isFolder": false,
+            "transformParent": ".assetpack/audio/main{m}/verity/sfx/its verity.mp3",
+            "metaData": {},
+            "inheritedMetaData": {
+                "m": true
+            },
+            "transformData": {}
+        },
+        ".assetpack/audio/main{m}/verity/sfx/its verity.ogg": {
+            "isFolder": false,
+            "transformParent": "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/verity/sfx/its verity.mp3",
+            "metaData": {},
+            "inheritedMetaData": {
+                "m": true
+            },
+            "transformData": {}
+        },
+        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/public/assets/main/verity/sfx/its verity.ogg": {
+            "isFolder": false,
+            "transformParent": ".assetpack/audio/main{m}/verity/sfx/its verity.ogg",
+            "metaData": {},
+            "inheritedMetaData": {
+                "m": true
+            },
+            "transformData": {}
+        },
+        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/verity/sfx/ask me anything.mp3": {
+            "isFolder": false,
+            "parent": "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/verity/sfx",
+            "metaData": {},
+            "inheritedMetaData": {
+                "m": true
+            },
+            "transformData": {},
+            "stats": {
+                "date": 1798135495907,
+                "duration": 25.518707999999606,
+                "success": true
+            },
+            "hash": "x85OIQ"
+        },
+        ".assetpack/audio/main{m}/verity/sfx/ask me anything.mp3": {
+            "isFolder": false,
+            "transformParent": "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/verity/sfx/ask me anything.mp3",
+            "metaData": {},
+            "inheritedMetaData": {
+                "m": true
+            },
+            "transformData": {}
+        },
+        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/public/assets/main/verity/sfx/ask me anything.mp3": {
+            "isFolder": false,
+            "transformParent": ".assetpack/audio/main{m}/verity/sfx/ask me anything.mp3",
+            "metaData": {},
+            "inheritedMetaData": {
+                "m": true
+            },
+            "transformData": {}
+        },
+        ".assetpack/audio/main{m}/verity/sfx/ask me anything.ogg": {
+            "isFolder": false,
+            "transformParent": "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/verity/sfx/ask me anything.mp3",
+            "metaData": {},
+            "inheritedMetaData": {
+                "m": true
+            },
+            "transformData": {}
+        },
+        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/public/assets/main/verity/sfx/ask me anything.ogg": {
+            "isFolder": false,
+            "transformParent": ".assetpack/audio/main{m}/verity/sfx/ask me anything.ogg",
+            "metaData": {},
+            "inheritedMetaData": {
+                "m": true
+            },
+            "transformData": {}
+        },
+        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/illusionary": {
+            "isFolder": true,
+            "parent": "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}",
+            "metaData": {},
+            "inheritedMetaData": {
+                "m": true
+            },
+            "transformData": {},
+            "stats": {
+                "date": 1798140230128,
+                "duration": 2.2298749992623925,
+                "success": true
+            }
+        },
+        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/illusionary/sfx": {
+            "isFolder": true,
+            "parent": "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/illusionary",
+            "metaData": {},
+            "inheritedMetaData": {
+                "m": true
+            },
+            "transformData": {},
+            "stats": {
+                "date": 1798139752363,
+                "duration": 0.6046660002321005,
+                "success": true
+            }
+        },
+        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/illusionary/images": {
+            "isFolder": true,
+            "parent": "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/illusionary",
+            "metaData": {},
+            "inheritedMetaData": {
+                "m": true
+            },
+            "transformData": {},
+            "stats": {
+                "date": 1798140230128,
+                "duration": 2.220499999821186,
+                "success": true
+            }
+        },
+        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/illusionary/images/illusionary.png": {
+            "isFolder": false,
+            "parent": "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/illusionary/images",
+            "metaData": {},
+            "inheritedMetaData": {
+                "m": true
+            },
+            "transformData": {},
+            "stats": {
+                "date": 1798140158056,
+                "duration": 62.481250000186265,
+                "success": true
+            },
+            "hash": "b5370g"
+        },
+        ".assetpack/mipmap/main{m}/illusionary/images/illusionary.png": {
+            "isFolder": false,
+            "transformParent": "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/illusionary/images/illusionary.png",
+            "metaData": {},
+            "inheritedMetaData": {
+                "m": true
+            },
+            "transformData": {}
+        },
+        ".assetpack/compress/main{m}/illusionary/images/illusionary.png": {
+            "isFolder": false,
+            "transformParent": ".assetpack/mipmap/main{m}/illusionary/images/illusionary.png",
+            "metaData": {},
+            "inheritedMetaData": {
+                "m": true
+            },
+            "transformData": {}
+        },
+        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/public/assets/main/illusionary/images/illusionary.png": {
+            "isFolder": false,
+            "transformParent": ".assetpack/compress/main{m}/illusionary/images/illusionary.png",
+            "metaData": {},
+            "inheritedMetaData": {
+                "m": true
+            },
+            "transformData": {}
+        },
+        ".assetpack/compress/main{m}/illusionary/images/illusionary.webp": {
+            "isFolder": false,
+            "transformParent": ".assetpack/mipmap/main{m}/illusionary/images/illusionary.png",
+            "metaData": {},
+            "inheritedMetaData": {
+                "m": true
+            },
+            "transformData": {}
+        },
+        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/public/assets/main/illusionary/images/illusionary.webp": {
+            "isFolder": false,
+            "transformParent": ".assetpack/compress/main{m}/illusionary/images/illusionary.webp",
+            "metaData": {},
+            "inheritedMetaData": {
+                "m": true
+            },
+            "transformData": {}
+        },
+        ".assetpack/mipmap/main{m}/illusionary/images/illusionary@0.5x.png": {
+            "isFolder": false,
+            "transformParent": "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/illusionary/images/illusionary.png",
+            "metaData": {},
+            "inheritedMetaData": {
+                "m": true
+            },
+            "transformData": {}
+        },
+        ".assetpack/compress/main{m}/illusionary/images/illusionary@0.5x.png": {
+            "isFolder": false,
+            "transformParent": ".assetpack/mipmap/main{m}/illusionary/images/illusionary@0.5x.png",
+            "metaData": {},
+            "inheritedMetaData": {
+                "m": true
+            },
+            "transformData": {}
+        },
+        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/public/assets/main/illusionary/images/illusionary@0.5x.png": {
+            "isFolder": false,
+            "transformParent": ".assetpack/compress/main{m}/illusionary/images/illusionary@0.5x.png",
+            "metaData": {},
+            "inheritedMetaData": {
+                "m": true
+            },
+            "transformData": {}
+        },
+        ".assetpack/compress/main{m}/illusionary/images/illusionary@0.5x.webp": {
+            "isFolder": false,
+            "transformParent": ".assetpack/mipmap/main{m}/illusionary/images/illusionary@0.5x.png",
+            "metaData": {},
+            "inheritedMetaData": {
+                "m": true
+            },
+            "transformData": {}
+        },
+        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/public/assets/main/illusionary/images/illusionary@0.5x.webp": {
+            "isFolder": false,
+            "transformParent": ".assetpack/compress/main{m}/illusionary/images/illusionary@0.5x.webp",
+            "metaData": {},
+            "inheritedMetaData": {
+                "m": true
+            },
+            "transformData": {}
+        },
+        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/illusionary/images/illusionaryorb.png": {
+            "isFolder": false,
+            "parent": "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/illusionary/images",
+            "metaData": {},
+            "inheritedMetaData": {
+                "m": true
+            },
+            "transformData": {},
+            "stats": {
+                "date": 1798140230128,
+                "duration": 12.74750000052154,
+                "success": true
+            },
+            "hash": "zzT9ZQ"
+        },
+        ".assetpack/mipmap/main{m}/illusionary/images/illusionaryorb.png": {
+            "isFolder": false,
+            "transformParent": "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/illusionary/images/illusionaryorb.png",
+            "metaData": {},
+            "inheritedMetaData": {
+                "m": true
+            },
+            "transformData": {}
+        },
+        ".assetpack/compress/main{m}/illusionary/images/illusionaryorb.png": {
+            "isFolder": false,
+            "transformParent": ".assetpack/mipmap/main{m}/illusionary/images/illusionaryorb.png",
+            "metaData": {},
+            "inheritedMetaData": {
+                "m": true
+            },
+            "transformData": {}
+        },
+        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/public/assets/main/illusionary/images/illusionaryorb.png": {
+            "isFolder": false,
+            "transformParent": ".assetpack/compress/main{m}/illusionary/images/illusionaryorb.png",
+            "metaData": {},
+            "inheritedMetaData": {
+                "m": true
+            },
+            "transformData": {}
+        },
+        ".assetpack/compress/main{m}/illusionary/images/illusionaryorb.webp": {
+            "isFolder": false,
+            "transformParent": ".assetpack/mipmap/main{m}/illusionary/images/illusionaryorb.png",
+            "metaData": {},
+            "inheritedMetaData": {
+                "m": true
+            },
+            "transformData": {}
+        },
+        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/public/assets/main/illusionary/images/illusionaryorb.webp": {
+            "isFolder": false,
+            "transformParent": ".assetpack/compress/main{m}/illusionary/images/illusionaryorb.webp",
+            "metaData": {},
+            "inheritedMetaData": {
+                "m": true
+            },
+            "transformData": {}
+        },
+        ".assetpack/mipmap/main{m}/illusionary/images/illusionaryorb@0.5x.png": {
+            "isFolder": false,
+            "transformParent": "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/raw-assets/main{m}/illusionary/images/illusionaryorb.png",
+            "metaData": {},
+            "inheritedMetaData": {
+                "m": true
+            },
+            "transformData": {}
+        },
+        ".assetpack/compress/main{m}/illusionary/images/illusionaryorb@0.5x.png": {
+            "isFolder": false,
+            "transformParent": ".assetpack/mipmap/main{m}/illusionary/images/illusionaryorb@0.5x.png",
+            "metaData": {},
+            "inheritedMetaData": {
+                "m": true
+            },
+            "transformData": {}
+        },
+        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/public/assets/main/illusionary/images/illusionaryorb@0.5x.png": {
+            "isFolder": false,
+            "transformParent": ".assetpack/compress/main{m}/illusionary/images/illusionaryorb@0.5x.png",
+            "metaData": {},
+            "inheritedMetaData": {
+                "m": true
+            },
+            "transformData": {}
+        },
+        ".assetpack/compress/main{m}/illusionary/images/illusionaryorb@0.5x.webp": {
+            "isFolder": false,
+            "transformParent": ".assetpack/mipmap/main{m}/illusionary/images/illusionaryorb@0.5x.png",
+            "metaData": {},
+            "inheritedMetaData": {
+                "m": true
+            },
+            "transformData": {}
+        },
+        "/Users/joycezhuo/Documents/Coding Projects/WeaponBallBattles/public/assets/main/illusionary/images/illusionaryorb@0.5x.webp": {
+            "isFolder": false,
+            "transformParent": ".assetpack/compress/main{m}/illusionary/images/illusionaryorb@0.5x.webp",
             "metaData": {},
             "inheritedMetaData": {
                 "m": true
